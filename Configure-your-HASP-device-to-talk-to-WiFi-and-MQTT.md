@@ -1,0 +1,1 @@
+Configure your HASP device to talk to WiFi and MQTT
