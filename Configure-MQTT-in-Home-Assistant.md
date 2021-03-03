@@ -19,4 +19,4 @@ Once you have an MQTT broker available, you can follow [this guide](https://www.
 
 ## Continue to the next step
 
-Once Home Assistant is configured for MQTT support, you can [proceed to setup your HASP device for WiFi and MQTT](https://github.com/HASwitchPlate/HASPone/wiki/Deploy-blueprints-in-Home-Assistant-to-control-HASP).
+Once Home Assistant is configured for MQTT support, you can [proceed to setup your HASP device for WiFi and MQTT](https://github.com/HASwitchPlate/HASPone/wiki/Configure-your-HASP-device-to-talk-to-WiFi-and-MQTT).

@@ -20,4 +20,4 @@
 
 ## Continue to the next step
 
-Once HASP is configured for WiFi and MQTT, you can [proceed to setup the Home Assistant Blueprints](https://github.com/HASwitchPlate/HASPone/wiki/Configure-your-HASP-device-to-talk-to-WiFi-and-MQTT).
+Once HASP is configured for WiFi and MQTT, you can [proceed to setup the Home Assistant Blueprints](https://github.com/HASwitchPlate/HASPone/wiki/HASPone-Blueprints-for-Home-Assistant).

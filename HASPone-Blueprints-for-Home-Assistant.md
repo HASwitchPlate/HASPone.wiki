@@ -13,7 +13,7 @@ With Home Assistant configured for MQTT, and your HASPone device connected to MQ
 
 With that out of the way, now it's time to customize your HASP!  In the [HASPone Blueprint Exchange](https://github.com/HASwitchPlate/HASPone/tree/main/Home_Assistant/blueprints) you'll find a collection of blueprints to import.  You can think of this as an "app store" for HASP.  The HASPone project includes 11 pages, each with its own arrangement of buttons and sliders.  Each of these controls can have one (or more) blueprints assigned to them.
 
-Let's try an example to see how this works!
+### Let's try an example to see how this works!
 
 1. Click the icon below to import a blueprint which displays a clock with a clock icon to the left:
 
@@ -25,4 +25,4 @@ Let's try an example to see how this works!
 5. At the top, edit the "Name" field to include the name you assigned to your HASP device, and modify the "p[x].b[y]" part to indicate the page and button you select.  For example, "kitchen HASP p[1].b[4] displays a clock with a clock icon".  We're doing this so that you can easily find the automation that is assigned to "p[1].b[4]" later.  You don't have to do this, but once you get a lot of blueprints deployed you'll wish you had 😃
 6. Click "SAVE" to save your new automation, then "RUN ACTIONS" to have the clock displayed on your HASP.
 
-That's it!  Repeat as desired for each blueprint you may want to use.  Blueprints will only need to be imported to your Home Assistant installation once, after it has been imported you can create as many automations and assign them to as many buttons as you like.
+That's it!  Repeat as desired for each blueprint you may want to use.  Each blueprint will only need to be imported to your Home Assistant installation once, after it has been imported you can create additional automations from that blueprint and assign them to as many buttons as you like.
