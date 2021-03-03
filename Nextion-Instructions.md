@@ -20,4 +20,4 @@ The Nextion simulator allows you to run [hardware-in-loop](https://en.wikipedia.
 
 Now the Simulator will accept input from and send output to your flashed ESP8266 without having a Nextion on hand!
 
-![Nextion Editor Simulator](Images/Nextion_Editor_Simulator.png?raw=true)
+![Nextion Editor Simulator](https://github.com/HASwitchPlate/HASPone/blob/main/images/Nextion_Editor_Page_and_Object_Ids.png?raw=true)
