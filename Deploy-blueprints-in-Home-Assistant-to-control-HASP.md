@@ -1,0 +1,1 @@
+Deploy blueprints in Home Assistant to control HASP
