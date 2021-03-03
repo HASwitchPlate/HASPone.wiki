@@ -17,3 +17,7 @@
 8. Click "Save" and the device will connect to your network.  Congratulations, you are now online!
 
 ![WiFi Config 2](https://github.com/HASwitchPlate/HASPone/blob/main/images/WiFi_Config_2.png?raw=true)
+
+## Continue to the next step
+
+Once HASP is configured for WiFi and MQTT, you can [proceed to setup the Home Assistant Blueprints](https://github.com/HASwitchPlate/HASPone/wiki/Configure-your-HASP-device-to-talk-to-WiFi-and-MQTT).

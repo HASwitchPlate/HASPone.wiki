@@ -16,3 +16,7 @@ Otherwise, if you're using a ["core" installation of Home Assistant](https://www
 ## MQTT Integration for Home Assistant
 
 Once you have an MQTT broker available, you can follow [this guide](https://www.home-assistant.io/integrations/mqtt/#configuration) to configure Home Assistant to utilize the new broker.  Be sure to [enable MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/)!
+
+## Continue to the next step
+
+Once Home Assistant is configured for MQTT support, you can [proceed to setup your HASP device for WiFi and MQTT](https://github.com/HASwitchPlate/HASPone/wiki/Deploy-blueprints-in-Home-Assistant-to-control-HASP).
