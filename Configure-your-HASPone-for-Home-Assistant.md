@@ -1,0 +1,1 @@
+# Configure your HASPone for Home Assistant
