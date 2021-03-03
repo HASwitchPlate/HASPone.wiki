@@ -12,7 +12,8 @@
 
 4. Select your WiFi network name and provide a password.  
 5. Enter the IP address of your MQTT broker. Typically, this will be the IP address of your Home Assistant system.
-6. Enter a username and password for the MQTT connection, which is usually going to be your Home Assistant username/password.
-7. Click "Save" and the device will connect to your network.  Congratulations, you are now online!
+6. Select the appropriate port.  This is usually 1883 for standard MQTT, or 8883 if TLS is enabled.
+7. Enter a username and password for the MQTT connection, which is usually going to be your Home Assistant username/password.
+8. Click "Save" and the device will connect to your network.  Congratulations, you are now online!
 
 ![WiFi Config 2](https://github.com/HASwitchPlate/HASPone/blob/main/images/WiFi_Config_2.png?raw=true)
