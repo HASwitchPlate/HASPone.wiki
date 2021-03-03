@@ -1,1 +1,1 @@
-Welcome to the HASPone wiki!
+# HASPone Documentation Home
