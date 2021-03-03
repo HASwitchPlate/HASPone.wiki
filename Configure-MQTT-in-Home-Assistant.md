@@ -1,0 +1,1 @@
+Configure MQTT in Home Assistant
