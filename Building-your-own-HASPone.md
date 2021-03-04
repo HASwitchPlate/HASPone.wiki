@@ -1,1 +1,1 @@
-# Building your own HASPone
+While the new hardware build docs are being re-written, [check the original project site here](https://github.com/aderusha/HASwitchPlate/tree/master/Documentation).
