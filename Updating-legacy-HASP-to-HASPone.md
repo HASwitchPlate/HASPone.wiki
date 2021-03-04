@@ -9,7 +9,7 @@ The upgrade to HASPone is substantial and it removes the dependency on packages.
 ![Update Firmware button](https://raw.githubusercontent.com/HASwitchPlate/HASPone/main/images/HASP_1.0_update_available.png)
 
 4. That process will take about a minute, afterwards your HASP will reboot.
-5. Back in the HASP web administration page, click the Update Firmware button.  You should see a green "HASP LCD update available!" mid-way down the screen.  Click "Update LCD from URL" to being the LCD update process.  This step can take 10 minutes or more, so get comfy.  Once that update completes, your HASP will once again restart.
-6. Go back to the HASP web administration page, and you'll now see a new option for "LCD Serial Speed".  Set that to 921600 and the next time you have to update the LCD firmware it'll go 8x faster than it did just now.  While you're at it, if you aren't actively developing firmware you might want to disable "USB serial debug output" for an extra performance boost.
+5. Back in the HASP web administration page, click the Update Firmware button.  You should see a message in green saying "HASP LCD update available!" mid-way down the screen.  Click "Update LCD from URL" to begin the LCD update process.  This step can take 10 minutes or more, so get comfy.  Once that update completes your HASP will once again restart.
+6. Go back to the HASP web administration page and you'll now see a new option for "LCD Serial Speed".  Set that to 921600 and the next time you have to update the LCD firmware it'll go 8x faster than it did just now.  While you're at it, if you aren't actively developing firmware you might want to disable "USB serial debug output" for an extra performance boost.
 
 Finally, [head over to the HASPone Blueprints for Home Assistant](https://github.com/HASwitchPlate/HASPone/wiki/HASPone-Blueprints-for-Home-Assistant) page to start customizing your new HASPone!
