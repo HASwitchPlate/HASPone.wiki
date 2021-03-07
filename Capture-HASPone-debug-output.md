@@ -21,4 +21,3 @@ This approach is useful to capture all debug output, even if the network isn't w
 ## Sharing your debug log
 
 If you're having problems with HASPone and would like some help, capturing your debug log is a key step to allow others to see what's happening on your device.  Copy the output from either method above, [paste it into a new Gist](https://gist.github.com/), and then share a link to the Gist in the [HASPone discussion forum](https://github.com/HASwitchPlate/HASPone/discussions) or [Discord chat](https://discord.gg/FvDu8SXSvJ).
-USB logging is useful if the device is in a state where it isn't connecting to your network, or where you need to watch what's happening during a power cycle.  Both conditions make 
