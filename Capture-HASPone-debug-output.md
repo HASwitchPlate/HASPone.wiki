@@ -12,6 +12,7 @@ Telnet debug logging is simple to enable and utilize, but is only available if t
 
 This approach is useful to capture all debug output, even if the network isn't working or to catch messages happening during a power cycle.  It requires disassembling the HASP by removing the 4 #1 phillips screws holding the rear enclosure on, and then pulling out the PCB by removing 2 1.5mm hex socket screws inside.
 
+* Enable serial debug on the HASP in the web admin page by checking "USB serial debug output enabled" and clicking "save settings".
 * Disassemble the HASP by removing the four #1 phillips screws holding the rear enclosure to the front face
 * Remove the two 1.5mm hex socket screws holding the PCB on, then pull the PCB out of the rear enclosure to expose the USB port
 * Connect the USB port to your PC, confirm that a COM port is created under Windows Device Manager > Ports.
