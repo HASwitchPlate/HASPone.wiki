@@ -16,7 +16,7 @@ This approach is useful to capture all debug output, even if the network isn't w
 * Disassemble the HASP by removing the four #1 phillips screws holding the rear enclosure to the front face
 * Remove the two 1.5mm hex socket screws holding the PCB on, then pull the PCB out of the rear enclosure to expose the USB port
 * Connect the USB port to your PC, confirm that a COM port is created under Windows Device Manager > Ports.
-* Connect to your serial port with PuTTY (or similar terminal program) using serial settings 8N1 and the COM port identified in the step above.
+* Connect to your serial port with PuTTY (or similar terminal program) using serial speed 115200, parity 8N1, and the COM port identified in the step above.
 
 ## Sharing your debug log
 
