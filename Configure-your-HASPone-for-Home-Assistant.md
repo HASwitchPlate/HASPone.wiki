@@ -14,6 +14,6 @@ If you run into any problems or have some questions, come talk to us in [the HAS
 
 [![HASPone first-time setup](https://github.com/HASwitchPlate/HASPone/blob/main/images/HASPone_first_time_setup_YouTube.png?raw=true)](https://youtu.be/zi784hr69QA)
 
-### Deep dive in the Core Functionality blueprint
+### Deep dive into the Core Functionality blueprint
 
 [![HASPone Core Functionality Blueprint](https://github.com/HASwitchPlate/HASPone/blob/main/images/HASPone_core_functionality_blueprint_YouTube.png?raw=true)](https://youtu.be/hTb49n4butI)
