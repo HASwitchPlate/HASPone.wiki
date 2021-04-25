@@ -12,7 +12,7 @@ If you run into any problems or have some questions, come talk to us in [the HAS
 
 ### Configure MQTT in Home Assistant, configure HASPone for WiFi and MQTT, and then deploy your first blueprint
 
-[![HASPone first-time setup](https://github.com/HASwitchPlate/HASPone/blob/main/images/HASPone_first_time_setup_YouTube.png?raw=true)](https://youtu.be/zi784hr69QA)
+[![HASPone first-time setup](https://github.com/HASwitchPlate/HASPone/blob/main/images/HASPone_core_functionality_blueprint_YouTube.png?raw=true)](https://youtu.be/zi784hr69QA)
 
 ### Deep dive in the Core Functionality blueprint
 
