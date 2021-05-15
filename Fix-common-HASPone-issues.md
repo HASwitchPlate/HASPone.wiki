@@ -1,4 +1,4 @@
-If you're experiencing problems with automations not firing or errors showing up when automations do fire, here are a few things you can do which might reset things back into a working state:
+If you're experiencing problems with automations not firing or errors showing up such as `UndefinedError: None has no element 0` when automations do fire, here are a few things you can do which might reset things back into a working state:
 
 ---
 
