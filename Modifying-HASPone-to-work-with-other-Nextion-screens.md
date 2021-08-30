@@ -1,4 +1,4 @@
-The HASPone project is pretty tightly tied to the Nextion 2.4" basic screen, model [`NX3224T024`](https://nextion.tech/datasheets/nx3224t024/).  If you're building your own HASPone, **it is strongly advised that you purchase this specific model device** for everything to work out of the box.
+The HASPone project is pretty tightly tied to the Nextion 2.4" basic screen, model [`NX3224T024`](https://amzn.to/2Y4zM7b).  If you're building your own HASPone, **it is strongly advised that you purchase this specific model device** for everything to work out of the box.
 
 ## Why the `NX3224T024`
 
