@@ -25,6 +25,7 @@ Nextion makes a line of display devices up to 10".  Parts of this project might 
 
 * You'll need to re-work the position of all objects on every page of the Nextion project in the [Nextion editor](https://nextion.tech/nextion-editor/).
 * Any updates to the main project that update the Nextion firmware will require that you repeat the process above with each release
+* Some of the provided Home Assistant blueprints provided in the project will not work correctly (typically, those blueprints which have "with icon" in the title).
 * You'll need to redesign both sides of the 3D printed enclosure models.
 * The power supply used in the project is rated for 600ma. ~250ma of that is utilized by the microcontroller, leaving about 350ma available for the Nextion.  Most Nextion models above 5" consume more than that, and as such, cannot be safely powered by the project PCB as provided.  [Check the Nextion datasheet library here](https://nextion.tech/datasheets/) to confirm the power draw for the specific display model is less than 350ma.
 
