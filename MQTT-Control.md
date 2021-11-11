@@ -126,8 +126,7 @@ Messages sent to the panel under the `command` topic will be handled based on th
 * **`-t 'hasp/plate01/command/lcdupdate' -m 'http://192.168.0.10:8123/local/HASwitchPlate.tft'`** The `lcdupdate` command subtopic attempts to update the Nextion from the HTTP URL named in the payload.
 * **`-t 'hasp/plate01/command/espupdate'`** The `espupdate` command subtopic with no message will attempt to update the ESP8266 from the HASP GitHub repository.
 * **`-t 'hasp/plate01/command/espupdate' -m 'http://192.168.0.10/local/HASwitchPlate.ino.d1_mini.bin'`** The `espdupdate` command subtopic attempts to update the ESP8266 from the HTTP URL named in the payload.
-
-In each of those commands, you can substitute the `<node_name>` for the `<group_name>` if you want to target all devices in a group.
+* **`-t 'hasp/plate01/command/beep' -m '100,200,3'`** The `beep` command will pulse GPIO D2 if "Keypress beep enabled on D2".  The 3 integer arguments are "on time", "off time", and "repeat".  `100,200,3` will pulse D2 high for 100msec, low for 200msec, and repeated 3 times.
 
 ## MQTT TLS connections
 
