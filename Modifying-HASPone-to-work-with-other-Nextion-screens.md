@@ -1,18 +1,18 @@
-The HASPone project is pretty tightly tied to the Nextion 2.4" basic screen, model [`NX3224T024`](https://amzn.to/2Y4zM7b).  If you're building your own HASPone, **it is strongly advised that you purchase this specific model device** for everything to work out of the box.
+The HASPone project is developed for the Nextion 2.4" Basic or Discovery devices, models [`NX3224T024`](https://amzn.to/2Y4zM7b) (Basic series) and [`NX3224F024`](https://itead.cc/product/nx3224f024-nextion-2-4-discovery-series-hmi-touch-display/) (Discovery series).  If you're building your own HASPone, **it is strongly advised that you purchase one of these two specific model devices** for everything to work out of the box.
 
-## Why the `NX3224T024`
+## Why the `NX3224T024` or `NX3224F024`
 
 * It's the largest Nextion device which can fit between the mounting screws of a North American workbox in portrait mode
-* It's less expensive than the other 2.4" devices ("Enhanced", "Intelligent", etc) and the project does not make any use of the additional functions offered by the more expensive models
-* It's usable with the English-language Nextion editor
-* The 3D printable enclosure models included with the project will only fit this specific display
-* The power supply on the PCB is specified to handle the current draw from this display
+* They're less expensive than the other 2.4" devices ("Enhanced", "Intelligent", etc) and the project does not make any use of the additional functions offered by the more expensive models
+* Usable with the English-language Nextion editor
+* The 3D printable enclosure models included with the project will only fit these two specific displays
+* The power supply on the PCB is specified to handle the current draw from these displays
 
 ## Using another model Nextion device
 
 It technically is possible to utilize another Nextion device with this project but you might need to do some substantial work on your side to make it happen.  This next section will explain that options available, and what one would need to do in order to accomodate the chosen display.
 
-## Using a 2.4" Nextion display that isn't the Basic model
+## Using a 2.4" Nextion display that isn't the Basic or Discovery models
 
 Using an Enhanced 2.4" Nextion display is possible in this project but is probably not a good idea.  You'll be creating extra work for yourself for no benefit, as the additional functionality is not used in the project.  You'll pay more for the device and what you'll get in return is additional hassle.
 
