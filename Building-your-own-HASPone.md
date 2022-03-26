@@ -22,30 +22,7 @@ A complete build that's ready to install will require the following components:
 
 ---
 
-# Electronics Assembly
-
-## Test Assembly
-
-Once the [ESP8266](01_Arduino_Sketch.md) and [Nextion](02_Nextion_HMI.md) firmware images have been flashed, you can connect the two devices together using the following wiring map:
-
-| WeMos Pin | Nextion Cable |
-|-----------|---------------|
-| 5V        | Red           |
-| GND       | Black         |
-| D7        | Blue          |
-| D4        | Yellow        |
-
-### First-time Setup
-
-With your device flashed and wired up, plug the WeMos into a USB port to power up your HASP.  You should be presented with an initialization screen and then information regarding WiFi access along with a QR code for easy connection.  With a PC or mobile device, connect to the WiFi SSID and password displayed on the Nextion (or serial output if you don't have the Nextion ready).  You should be prompted to open a [configuration website](http://192.168.4.1) which will allow you to configure HASP to connect to your WiFi network.  You can set the MQTT broker information and admin credentials now, or use the web interface to do so later.  Once you `save settings` the device will connect to your network.  Congratulations, you are now online!
-
-![WiFi Config 0](https://github.com/aderusha/HASwitchPlate/blob/master/Documentation/Images/WiFi_Config_0.png?raw=true) ![WiFi Config 1](https://github.com/aderusha/HASwitchPlate/blob/master/Documentation/Images/WiFi_Config_1.png?raw=true) ![WiFi Config 2](https://github.com/aderusha/HASwitchPlate/blob/master/Documentation/Images/WiFi_Config_2.png?raw=true)
-
-If you are still testing the HASP before complete assembly, continue to the [Home Assistant section](05_Home_Assistant.md) to configure your Home Assistant installation to support your HASP device.
-
----
-
-## Complete Electronics Assembly
+## Electronics Assembly
 
 > ## WARNING: do not connect AC power and USB at the same time, as there is a chance you could fry your USB ports.  Always disconnect AC before connecting USB or serial to the ESP8266 and Nextion panel (or doing anything else to the device for that matter)
 
