@@ -20,14 +20,6 @@ A complete build that's ready to install will require the following components:
 * [Two M2 self-tapping 6MM screws](https://amzn.to/2V0djBg) (or just any 4-6mm M2 screws) to mount PCB in rear enclosure
 * [Four 20mm M2 flathead screws](https://amzn.to/2TQvd9N) and [four 3mm M2 threaded inserts](https://amzn.to/2N511Fh) to fasten both halves of the enclosure together
 
-# We're Moving!
-
-This repository is an archived snapshot of the pre-1.0 HASP project.
-
-## [Click here to head to the new home for HASPone!](https://github.com/HASwitchPlate/HASPone)
-
-Below you'll find saved information about previous versions of HASP.
-
 ---
 
 # Electronics Assembly
