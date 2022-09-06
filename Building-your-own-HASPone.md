@@ -12,13 +12,13 @@ A complete build that's ready to install will require the following components:
 * [3D printed rear cover](3D_Printable_Models/HASwitchPlate_rear_nolcdmod.stl)
 * [Mean Well IRM-03-5 AC to 5VDC Power supply](https://amzn.to/2UUWGa8)
 * [PCB](PCB/)
-* [2N3904 NPN Transistor](https://amzn.to/2TRuwwD)
+* [2N3904 NPN Transistor](https://amzn.to/3AQraRm)
 * [1k Ohm Resistor](https://amzn.to/2Ec3kTZ)
 * [4pin 2.54mm JST-XH PCB header](https://amzn.to/2Eaywmt)
 * [Rubber grommet](https://amzn.to/2N6Etny)
-* [6" each of white and black 300V 18AWG stranded power cables](https://amzn.to/2EcMmoA)
+* [6" each of white and black 300V 18AWG stranded power cables](https://amzn.to/3Qjied8)
 * [Two M2 self-tapping 6MM screws](https://amzn.to/2V0djBg) (or just any 4-6mm M2 screws) to mount PCB in rear enclosure
-* [Four 20mm M2 flathead screws](https://amzn.to/2TQvd9N) and [four 3mm M2 threaded inserts](https://amzn.to/2N511Fh) to fasten both halves of the enclosure together
+* [Four 20mm M2 flathead screws](https://amzn.to/2TQvd9N) and [four 3mm M2 threaded inserts](https://amzn.to/3efdJmj) to fasten both halves of the enclosure together
 
 ---
 
